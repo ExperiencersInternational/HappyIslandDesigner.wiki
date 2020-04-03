@@ -1,0 +1,1 @@
+Welcome to the Happy Island Designer wiki! This contains documentation and other stuff in order to help people. Use the sidebar to go to pages in the wiki!
